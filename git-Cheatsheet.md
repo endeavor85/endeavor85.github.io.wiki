@@ -3,7 +3,7 @@
 git log origin/master..HEAD
 ```
 
-##### Delete remote branches
+##### Delete remote branch
 ```
 git push origin :branchname
 ```

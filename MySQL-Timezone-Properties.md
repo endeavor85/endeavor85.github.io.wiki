@@ -1,4 +1,4 @@
-Reference: http://dev.mysql.com/doc/refman/5.0/en/connector-j-reference-configuration-properties.html
+Reference: http://dev.mysql.com/doc/connector-j/en/connector-j-reference-configuration-properties.html
 
 When using JPA, use `?useJDBCCompliantTimezoneShift=true&useSSPSCompatibleTimezoneShift=true` to store in `GMT` on database.
 

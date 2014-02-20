@@ -1,5 +1,7 @@
 Reference: http://dev.mysql.com/doc/refman/5.0/en/connector-j-reference-configuration-properties.html
 
+When using JPA, use `?useJDBCCompliantTimezoneShift=true&useSSPSCompatibleTimezoneShift=true` to store in `GMT` on database.
+
 Property Name | Description | Default Value
 --- | --- | ---
 `noTimezoneConversionForTimeType` | Don't convert TIME values using the server timezone if `"useTimezone=true"` | `false`

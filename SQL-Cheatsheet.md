@@ -1,26 +1,18 @@
 ### MySQL Query Logging
 
-To enable logging of all SQL queries, run the following from a MySQL command line client:
+(run from a MySQL command line client)
 
 ```mysql
+# To enable logging:
 SET GLOBAL general_log = 1;
 SET GLOBAL log_output = 'table';
-```
 
-To view the log:
-
-```mysql
+# To view the log:
 select * from mysql.general_log;
-```
 
-To clear the log:
-
-```mysql
+# To clear the log:
 TRUNCATE mysql.general_log;
-```
 
-To disable logging:
-
-```mysql
+# To disable logging:
 SET GLOBAL general_log = 0;
 ```

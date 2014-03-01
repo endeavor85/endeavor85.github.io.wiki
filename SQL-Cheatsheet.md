@@ -19,7 +19,7 @@ SET GLOBAL general_log = 0;
 
 Use the `FOREIGN_KEY_CHECKS` session variable to enable/disable foreign key constraints for the current session.
 
-```
+```mysql
 # disable
 SET FOREIGN_KEY_CHECKS = 0;
 

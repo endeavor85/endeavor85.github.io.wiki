@@ -1,7 +1,5 @@
 ### MySQL Query Logging
 
-(run from a MySQL command line client)
-
 ```mysql
 # To enable logging:
 SET GLOBAL general_log = 1;
@@ -15,4 +13,19 @@ TRUNCATE mysql.general_log;
 
 # To disable logging:
 SET GLOBAL general_log = 0;
+```
+
+### Disable Foreign Key Constraints
+
+Use the `FOREIGN_KEY_CHECKS` session variable to enable/disable foreign key constraints for the current session.
+
+```
+# disable
+SET FOREIGN_KEY_CHECKS = 0;
+
+# enable
+SET FOREIGN_KEY_CHECKS = 1;
+
+# see current value
+SELECT @@FOREIGN_KEY_CHECKS;
 ```

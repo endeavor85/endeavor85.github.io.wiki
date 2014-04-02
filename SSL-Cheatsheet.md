@@ -42,7 +42,7 @@ The download will contain three files:
 1. Select "Upload a new SSL Certificate" and complete the form as follows:
     * Certificate Name: `ALIAS-[CA][DATE]` (how the certificate will appear in EC2 dropdown menus)
     * Private Key: (copy text from `ALIAS.keypair.pem`)
-    * Public Key: (copy text from `#########.crt`)
+    * Public Key Certificate: (copy text from `#########.crt`)
     * Certificate Chain: (copy text from `gd_bundle.crt`)
 1. Repeat for additional load balancers where appropriate.
 

@@ -1,3 +1,5 @@
+### Installation
+
 You will need `openssl` to perform the following instructions.
 
 > Git for Windows comes with a binary version of `openssl.exe` located at `.\Git\bin\openssl.exe`.  

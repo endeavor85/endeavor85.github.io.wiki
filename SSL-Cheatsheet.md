@@ -12,6 +12,9 @@ openssl genrsa -out ALIAS.keypair.pem 2048
 ```
 > (don't use a passphrase for the private key - can't upload to amazon that way)
 
+> If `opennssl` output contains `unable to write 'random state'`, first run the command `set RANDOM=.rnd`.
+> See http://stackoverflow.com/a/3058123/1978593
+
 ##### Extract public key (produces ALIAS.public.pem)
 ```
 openssl rsa -in ALIAS.keypair.pem -out ALIAS.public.pem -outform PEM

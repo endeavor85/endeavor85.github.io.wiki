@@ -23,7 +23,7 @@ openssl rsa -in ALIAS.keypair.pem -out ALIAS.public.pem -outform PEM
 ```
 openssl req -new -key ALIAS.keypair.pem -out ALIAS.csr.pem
 ```
-> When prompted, enter the following details (and leave challenge passcode blank):
+> When prompted, enter the details similar to below (and leave challenge passcode blank):
   `CN=ALIAS, OU=Web Service, O="Aquila Technical Systems, LLC.", L=Manor, ST=Texas, C=US`
 
 ##### Copy CSR to GoDaddy, wait for certificate to be signed and returned.

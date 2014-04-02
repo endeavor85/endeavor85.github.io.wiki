@@ -4,7 +4,7 @@ You will need `openssl` to perform the following instructions.
 
 > Git for Windows comes with a binary version of `openssl.exe` located at `.\Git\bin\openssl.exe`.  
 
-In the instructions below, substitute the domain name for ALIAS (e.g., DOMAIN=mydomain.com)
+In the instructions below, substitute the domain name for ALIAS (e.g., ALIAS=mydomain.com)
 
 ##### Generate public and private RSA key pair (produces ALIAS.keypair.pem):
 ```

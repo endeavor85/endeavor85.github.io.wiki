@@ -32,8 +32,8 @@ Submit the text contents of `ALIAS.csr.pem` to the CA.  CA will sign the certifi
 ##### Choose to download the certificate from GoDaddy for a Tomcat server.
 The download will contain three files:
 * `#########.crt` (some alphanumeric disaster)
-* `gd_bundle.crt`
-* `gd_intermediate.crt`
+* `gd_bundle-g2-g1.crt`
+* `gdig2.crt`
 
 ##### Upload SSL Certificate to AWS for use by EC2 Load Balancers
 1. In the AWS Console, navigate to EC2 -> Network & Security -> Load Balancers.
@@ -43,7 +43,7 @@ The download will contain three files:
     * Certificate Name: `ALIAS-[CA][DATE]` (how the certificate will appear in EC2 dropdown menus)
     * Private Key: (copy text from `ALIAS.keypair.pem`)
     * Public Key Certificate: (copy text from `#########.crt`)
-    * Certificate Chain: (copy text from `gd_bundle.crt`)
+    * Certificate Chain: (copy text from `gd_bundle-g2-g1.crt`)
 1. Repeat for additional load balancers where appropriate.
 
 ##### Securing Subdomains

@@ -14,6 +14,7 @@ openssl req -new -newkey rsa:2048 -nodes -out ALIAS.csr.pem -keyout ALIAS.keypai
 ```
 > When prompted, enter the details similar to below (and leave challenge passcode blank):
   `CN=ALIAS, OU=Web Service, O="Aquila Technical Systems, LLC.", L=Manor, ST=Texas, C=US`
+
 > (don't use a passphrase for the private key - can't upload to amazon that way)
 
 ##### Extract public key (produces ALIAS.public.pem)

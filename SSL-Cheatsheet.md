@@ -2,29 +2,24 @@
 
 You will need `openssl` to perform the following instructions.
 
-> Git for Windows comes with a binary version of `openssl.exe` located at `.\Git\bin\openssl.exe`.  
+> Git for Windows comes with a binary version of `openssl.exe` located at `%PROGRAMFILES(x86)%\Git\bin\openssl.exe`.
 
 In the instructions below, substitute the domain name for ALIAS (e.g., ALIAS=mydomain.com)
 
-##### Generate public and private RSA key pair (produces ALIAS.keypair.pem):
-```
-openssl genrsa -out ALIAS.keypair.pem 2048
-```
-> (don't use a passphrase for the private key - can't upload to amazon that way)
+> Alternatively, use [this script](https://gist.github.com/endeavor85/1bb5b90b9f781314e9a3) to generate the keypair and CSR.
 
-> If `opennssl` output contains `unable to write 'random state'`, first run the command `set RANDOM=.rnd`.
-> See http://stackoverflow.com/a/3058123/1978593
+##### Generate public and private RSA key pair and Certificate Signing Request (CSR) (produces ALIAS.keypair.pem and ALIAS.csr.pem):
+```
+openssl req -new -newkey rsa:2048 -nodes -out ALIAS.csr.pem -keyout ALIAS.keypair.pem
+```
+> When prompted, enter the details similar to below (and leave challenge passcode blank):
+  `CN=ALIAS, OU=Web Service, O="Aquila Technical Systems, LLC.", L=Manor, ST=Texas, C=US`
+> (don't use a passphrase for the private key - can't upload to amazon that way)
 
 ##### Extract public key (produces ALIAS.public.pem)
 ```
 openssl rsa -in ALIAS.keypair.pem -out ALIAS.public.pem -outform PEM
 ```
-##### Generate Certificate Signing Request (CSR) (produces ALIAS.csr.pem)
-```
-openssl req -new -key ALIAS.keypair.pem -out ALIAS.csr.pem
-```
-> When prompted, enter the details similar to below (and leave challenge passcode blank):
-  `CN=ALIAS, OU=Web Service, O="Aquila Technical Systems, LLC.", L=Manor, ST=Texas, C=US`
 
 ##### Copy CSR to GoDaddy, wait for certificate to be signed and returned.
 Submit the text contents of `ALIAS.csr.pem` to the CA.  CA will sign the certificate and return the signed certificates (CRT).

@@ -78,7 +78,7 @@ class Truck extends Vehicle
 }
 ```
 
-You want to build a generic query for `Vehicle`, but include some specific criteria for `Car` and `Truck`.  Using `Vehicle` as the root of the query, you can down cast to `Car` or `Truck` when necessary using Query Casting.
+You want to build a generic query for `Vehicle`, but need to include some specific criteria for `Car` and `Truck`.  Using `Vehicle` as the root of the query, you can down cast to `Car` or `Truck` when necessary using [Query Casting](https://wiki.eclipse.org/EclipseLink/UserGuide/JPA/Basic_JPA_Development/Querying/Query_Casting).
 
 ```java
 public <T extends Vehicle> List<T> listCapableVehicles(Class<T> vehicleClass, float maxWeight, float haulSize)

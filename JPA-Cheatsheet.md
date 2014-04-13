@@ -68,13 +68,13 @@ class abstract Vehicle
 @Entity
 class Car extends Vehicle
 {
-    float trunkVolume;
+    float trunkSize;
 }
 
 @Entity
 class Truck extends Vehicle
 {
-    float bedLength;
+    float bedSize;
 }
 ```
 
@@ -87,9 +87,26 @@ public <T extends Vehicle> List<T> listCapableVehicles(Class<T> vehicleClass, fl
     CriteriaQuery<T> cq = cb.createQuery(vehicleClass);
     Root<T> vehicle_ = cq.from(vehicleClass);
 
-    Path<Float> maxWeight_ = part_.get(TrackablePart_.deleted);
+    ParameterExpression<Float> maxWeight_param = cb.parameter(Float.class);
+    ParameterExpression<Float> haulSize_param = cb.parameter(Float.class);
+
+    List<Predicate> predicates = new ArrayList<Predicate>();
+
+    // superclass criteria
+    predicates.add(cb.gt(maxWeight_param, vehicle_.get(Vehicle_.weight)));
+
+    // subclass criteria, determine which subclass vehicleClass is
+    if(vehicle_.isAssignableFrom(Car.class))
+        // cast to Car class
+        predicates.add(cb.lt(haulSize_param, ((Path<Car>)vehicle_.as(Car.class)).get(Car_.trunkSize)));
+    else if(vehicle_.isAssignableFrom(Truck.class))
+        predicates.add(cb.lt(haulSize_param, ((Path<Truck>)vehicle_.as(Truck.class)).get(Truck_.bedSize)));
+
+    ....
 }
 ```
+
+The criteria above use the `Expression.as(Class<X> type)' method to down cast the query into the appropriate subclass.
 
 ### ID Generation Tables
 

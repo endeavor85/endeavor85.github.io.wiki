@@ -107,7 +107,7 @@ public <T extends Vehicle> List<T> listCapableVehicles(Class<T> vehicleClass, fl
 }
 ```
 
-The criteria above use the `Expression.as(Class<X> type)' method to down cast the query into the appropriate subclass.
+The criteria above use the `Expression.as(Class<X> type)` method to down cast the query into the appropriate subclass.
 
 ### ID Generation Tables
 

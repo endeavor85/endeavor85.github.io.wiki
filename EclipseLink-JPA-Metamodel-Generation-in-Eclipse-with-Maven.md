@@ -1,4 +1,25 @@
-In order to have type-safe queries you must generate and use a metamodel of your JPA entities.  Using the `maven-processor-plugin` you can generate the metamodel sources then use them when building JPA queries.
+In order to have type-safe queries you must generate and use a metamodel of your JPA entities.
+
+## Using Dali (Suggested Method)
+
+Using Dali (part of the Eclipse Web Tools Platform), the metamodel can be auto-generated and included in your project.  The metamodel classes will be generated and placed in a source folder which is added to the project.  Then JPA queries can reference the metamodel classes to achieve some type-safety.
+
+> Make sure the project is using JPA version 2.0 or later.
+
+1. Open the project properties in Eclipse and select **Java Build Path**.
+1. Click **Add Folder..** and create a folder named `generated`.
+1. Now select **JPA** from the project properties on the left.
+1. Near the bottom, locate **Canonical metamodel (JPA 2.0)**.
+1. For **Source folder**, select the newly-created `generated` folder from the dropdown.
+1. Press **OK**.
+
+That's it!  The project should automatically be rebuilt, and the metamodel should now appear in the `generated` source folder.
+
+> If you notice some associations missing from the metamodel classes, be sure to annotate them with some JPA annotation in the class file.
+
+## Using CanonicalModelProcessor with Maven (Older Method)
+
+Using the `maven-processor-plugin` you can generate the metamodel sources then use them when building JPA queries.
 
 Reference: http://blog.jonasbandi.net/2011/09/using-jpa-metamodel-annotation.html
 

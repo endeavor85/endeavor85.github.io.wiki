@@ -53,6 +53,44 @@ CREATE TABLE  other_entity
 )
 ```
 
+### Query Casting
+
+Query Casting allows you to down cast a superclass to a subclass when building type-safe queries.  For example, say you have the following entities:
+
+```java
+@MappedSuperclass
+class abstract Vehicle
+{
+    String vin;
+    float weight;
+}
+
+@Entity
+class Car extends Vehicle
+{
+    float trunkVolume;
+}
+
+@Entity
+class Truck extends Vehicle
+{
+    float bedLength;
+}
+```
+
+You want to build a generic query for `Vehicle`, but include some specific criteria for `Car` and `Truck`.  Using `Vehicle` as the root of the query, you can down cast to `Car` or `Truck` when necessary using Query Casting.
+
+```java
+public <T extends Vehicle> List<T> listCapableVehicles(Class<T> vehicleClass, float maxWeight, float haulSize)
+{
+    ...
+    CriteriaQuery<T> cq = cb.createQuery(vehicleClass);
+    Root<T> vehicle_ = cq.from(vehicleClass);
+
+    Path<Float> maxWeight_ = part_.get(TrackablePart_.deleted);
+}
+```
+
 ### ID Generation Tables
 
 Entities with generated IDs will use the common sequence (`SEQ_GEN`), unless specified otherwise.  Use the following method to enable an entity class to use its own sequence.

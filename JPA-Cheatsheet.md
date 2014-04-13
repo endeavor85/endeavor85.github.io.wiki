@@ -97,9 +97,10 @@ public <T extends Vehicle> List<T> listCapableVehicles(Class<T> vehicleClass, fl
 
     // subclass criteria, determine which subclass vehicleClass is
     if(vehicle_.isAssignableFrom(Car.class))
-        // cast to Car class
+        // need to cast to Car class
         predicates.add(cb.lt(haulSize_param, ((Path<Car>)vehicle_.as(Car.class)).get(Car_.trunkSize)));
     else if(vehicle_.isAssignableFrom(Truck.class))
+        // need to cast to Truck class
         predicates.add(cb.lt(haulSize_param, ((Path<Truck>)vehicle_.as(Truck.class)).get(Truck_.bedSize)));
 
     ....

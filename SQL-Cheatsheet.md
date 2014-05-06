@@ -29,3 +29,12 @@ SET FOREIGN_KEY_CHECKS = 1;
 # see current value
 SELECT @@FOREIGN_KEY_CHECKS;
 ```
+
+
+### Change Date Field Values
+
+Use the `DATE_ADD(...)` function to modify a datetime value.
+
+```mysql
+UPDATE `SHOWTIME` s SET s.`STARTTIME` = DATE_ADD(s.`STARTTIME`, INTERVAL 7 DAY);
+```

@@ -36,5 +36,6 @@ SELECT @@FOREIGN_KEY_CHECKS;
 Use the `DATE_ADD(...)` function to modify a datetime value.
 
 ```mysql
+# add 7 days to `SHOWTIME`.`STARTTIME`
 UPDATE `SHOWTIME` s SET s.`STARTTIME` = DATE_ADD(s.`STARTTIME`, INTERVAL 7 DAY);
 ```

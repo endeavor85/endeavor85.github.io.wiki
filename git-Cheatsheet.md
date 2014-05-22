@@ -7,3 +7,10 @@ git log origin/master..HEAD
 ```
 git push origin :branchname
 ```
+
+##### Update submodule projects
+When you clone a project containing submodule projects, the submodule projects are not cloned.  The following commands will clone them:
+```
+git submodule init
+git submodule update
+```

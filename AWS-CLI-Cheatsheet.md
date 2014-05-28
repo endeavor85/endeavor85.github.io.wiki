@@ -1,3 +1,5 @@
+[AWS CLI Documentation](http://docs.aws.amazon.com/cli/latest/index.html)
+
 ## General Usage
 
 Configure multiple AWS accounts (or IAM users) using the `~/.aws/config` file:

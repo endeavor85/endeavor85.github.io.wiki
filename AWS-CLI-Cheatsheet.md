@@ -31,11 +31,15 @@ aws --profile=business ...
 
 ### List certificates
 
+[list-server-certificates](http://docs.aws.amazon.com/cli/latest/reference/iam/list-server-certificates.html)
+
 ```
 aws iam list-server-certificates
 ```
 
 ### Delete a certificate
+
+[delete-server-certificates](http://docs.aws.amazon.com/cli/latest/reference/iam/delete-server-certificate.html)
 
 `CERTIFICATE_NAME` is the part after `*:server-certificate/` in the certificate's ARN.
 > e.g. `arn:aws:iam::012345678901:server-certificate/`**`test.example.com-SelfSigned-2014`**

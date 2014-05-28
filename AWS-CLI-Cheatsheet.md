@@ -26,3 +26,18 @@ aws --profile=business ...
 ```
 
 ## Manage SSL Certificates
+
+### List certificates
+
+```
+aws iam list-server-certificates
+```
+
+### Delete a certificate
+
+`CERTIFICATE_NAME` is the part after `*:server-certificate/` in the certificate's ARN.
+> e.g. `arn:aws:iam::012345678901:server-certificate/`**`test.example.com-SelfSigned-2014`**
+
+```
+aws iam delete-server-certificate --server-certificate-name CERTIFICATE_NAME
+```

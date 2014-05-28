@@ -44,3 +44,18 @@ The download will contain three files:
 
 ##### Securing Subdomains
 Subdomains are managed in GoDaddy using "Subject Alternative Names"
+
+***
+
+### Self-Signed Certificate
+
+The following command produces `ALIAS.private.pem` (private key) and `ALIAS.crt` (self-signed public key certificate):
+```
+openssl req -x509 -nodes -days 1095 -newkey rsa:2048 -keyout ALIAS.private.pem -out ALIAS.crt
+```
+
+Now use the following for the AWS EC2 Load Balancer SSL Certificate:
+ * Certificate Name: `ALIAS-self[DATE]` (how the certificate will appear in EC2 dropdown menus)
+ * Private Key: (copy text from `ALIAS.private.pem`)
+ * Public Key Certificate: (copy text from `ALIAS.crt`)
+ * Certificate Chain: (leave blank)

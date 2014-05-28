@@ -6,6 +6,7 @@
 * [[SQL Cheatsheet]]
 * [[CloudFormation Cheatsheet]]
 * [[SSL Cheatsheet]]
+* [[AWS CLI Cheatsheet]]
 
 ### Database
 * [[MySQL Timezone Properties]]

@@ -47,3 +47,23 @@ aws iam list-server-certificates
 ```
 aws iam delete-server-certificate --server-certificate-name CERTIFICATE_NAME
 ```
+
+## Cloud Formation
+
+### List stacks
+
+[list-stacks](http://docs.aws.amazon.com/cli/latest/reference/cloudformation/list-stacks.html)
+
+This command will list ALL stacks, even the ones that have been deleted (for all time?).  Use the `--stack-status-filter` option to limit these results.
+
+```
+aws cloudformation list-stacks --stack-status-filter CREATE_COMPLETE UPDATE_COMPLETE
+```
+
+### List stack resources
+
+[list-stack-resources](http://docs.aws.amazon.com/cli/latest/reference/cloudformation/list-stack-resources.html)
+
+```
+aws cloudformation list-stack-resources --stack-name STACK_NAME
+```

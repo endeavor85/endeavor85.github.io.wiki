@@ -4,6 +4,8 @@
 
 ## General Usage
 
+### Profiles
+
 Configure multiple AWS accounts (or IAM users) using the `~/.aws/config` file:
 
 ```

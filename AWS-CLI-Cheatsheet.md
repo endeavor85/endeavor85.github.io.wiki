@@ -1,5 +1,7 @@
 [AWS CLI Documentation](http://docs.aws.amazon.com/cli/latest/index.html)
 
+[AWS CLI Queries](http://docs.aws.amazon.com/cli/latest/userguide/controlling-output.html)
+
 ## General Usage
 
 Configure multiple AWS accounts (or IAM users) using the `~/.aws/config` file:

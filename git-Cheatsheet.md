@@ -8,6 +8,11 @@ git log origin/master..HEAD
 git push origin :branchname
 ```
 
+##### Get short revision number
+```
+git rev-parse --short HEAD
+```
+
 ##### Update submodule projects
 When you clone a project containing submodule projects, the submodule projects are not cloned.  The following commands will clone them:
 ```

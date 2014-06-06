@@ -71,3 +71,13 @@ aws cloudformation list-stacks --stack-status-filter CREATE_COMPLETE UPDATE_COMP
 ```
 aws cloudformation list-stack-resources --stack-name STACK_NAME
 ```
+
+### Validate template
+
+[validate-template](http://docs.aws.amazon.com/cli/latest/reference/cloudformation/validate-template.html)
+
+This will tell you what, if anything, is wrong with your cloudformation template file. You can also use `--template-url` instead of `--template-body` when necessary.
+
+```
+aws cloudformation validate-template --template-body file://C:/path/to/the.template
+```

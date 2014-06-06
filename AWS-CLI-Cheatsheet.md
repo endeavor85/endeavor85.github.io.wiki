@@ -81,3 +81,11 @@ This will tell you what, if anything, is wrong with your cloudformation template
 ```
 aws cloudformation validate-template --template-body file://C:/path/to/the.template
 ```
+
+### List stack output variables
+
+[describe-stacks](http://docs.aws.amazon.com/cli/latest/reference/cloudformation/describe-stacks.html)
+
+```
+aws cloudformation describe-stacks --stack-name STACK_NAME --output table --query Stacks[0].Outputs[*]
+```

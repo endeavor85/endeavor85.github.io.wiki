@@ -1,7 +1,5 @@
 [AWS CLI Documentation](http://docs.aws.amazon.com/cli/latest/index.html)
 
-[AWS CLI Queries](http://docs.aws.amazon.com/cli/latest/userguide/controlling-output.html)
-
 ## General Usage
 
 ### Profiles
@@ -88,4 +86,20 @@ aws cloudformation validate-template --template-body file://C:/path/to/the.templ
 
 ```
 aws cloudformation describe-stacks --stack-name STACK_NAME --output table --query Stacks[0].Outputs[*]
+```
+
+## Queries/Filters
+
+[AWS CLI Queries](http://docs.aws.amazon.com/cli/latest/userguide/controlling-output.html)
+
+https://github.com/aws/aws-cli/issues/368#issuecomment-37569541
+
+Example - get Value of all ec2 instance tags whose "Key" equals "Name"
+```
+aws ec2 describe-instances --query 'Reservations[].Instances[].Tags[*][?Key==`Name`].Value'
+```
+
+Example - get InstanceId and Value of all ec2 instance tags whose "Key" equals "Name"
+```
+aws ec2 describe-instances --query 'Reservations[].Instances[].{id: InstanceId, tagvalue: Tags[*][?Key==`Name`].Value}'
 ```

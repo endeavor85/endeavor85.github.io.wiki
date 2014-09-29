@@ -123,5 +123,5 @@ aws
 
 (copy/paste)
 ```
-aws --profile PROFILE elasticbeanstalk describe-configuration-settings --application-name APPLICATION_NAME --environment-name ENVIRONMENT_NAME --query 'ConfigurationSettings[0].OptionSettings[?Namespace==`aws:elasticbeanstalk:application:environment`].{name: OptionName, value: Value}' --output table
+aws --profile PROFILE elasticbeanstalk describe-configuration-settings --application-name APPLICATION_NAME --environment-name ENVIRONMENT_NAME --query "ConfigurationSettings[0].OptionSettings[?Namespace==`aws:elasticbeanstalk:application:environment`].{name: OptionName, value: Value}" --output table
 ```

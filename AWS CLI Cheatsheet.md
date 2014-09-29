@@ -90,10 +90,9 @@ aws cloudformation describe-stacks --stack-name STACK_NAME --output table --quer
 
 ## Queries/Filters
 
-[AWS CLI Queries](http://docs.aws.amazon.com/cli/latest/userguide/controlling-output.html)
-[JMESpath](http://jmespath.readthedocs.org/en/latest/specification.html)
-
-https://github.com/aws/aws-cli/issues/368#issuecomment-37569541
+* [AWS CLI Queries](http://docs.aws.amazon.com/cli/latest/userguide/controlling-output.html)
+* [JMESpath](http://jmespath.readthedocs.org/en/latest/specification.html)
+* [Example](https://github.com/aws/aws-cli/issues/368#issuecomment-37569541)
 
 Example - get Value of all ec2 instance tags whose "Key" equals "Name"
 ```

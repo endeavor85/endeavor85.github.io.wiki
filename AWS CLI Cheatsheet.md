@@ -127,4 +127,5 @@ aws --profile PROFILE elasticbeanstalk describe-configuration-settings --applica
 ```
 
 > To hide `null` values add the following to the query option: ` | [?not_null(value)]` (using a pipe expression)
+
 > Results are sorted by name using the query expression ` | sort_by(@, &name)`

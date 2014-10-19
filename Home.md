@@ -11,6 +11,9 @@
 ### Database
 * [[MySQL Timezone Properties]]
 
+### Jersey
+* [[Dependency Injection]]
+
 ### JPA
 * [[EclipseLink JPA Metamodel Generation in Eclipse with Maven]]
 

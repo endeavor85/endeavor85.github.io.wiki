@@ -129,3 +129,24 @@ aws --profile PROFILE elasticbeanstalk describe-configuration-settings --applica
 > To hide `null` values add the following to the query option: ` | [?not_null(value)]` (using a pipe expression)
 
 > Results are sorted by name using the query expression ` | sort_by(@, &name)`
+
+#### S3
+
+##### Show bucket size
+
+This command will show the sum of a bucket's content size and the number of objects in the bucket.
+
+(formatted)
+```
+aws
+  --profile PROFILE
+  s3api list-objects
+  --bucket BUCKET_NAME
+  --output json
+  --query "[sum(Contents[].Size), length(Contents[])]"
+```
+
+(copy/paste)
+```
+aws --profile PROFILE s3api list-objects --bucket BUCKET_NAME --output json --query "[sum(Contents[].Size), length(Contents[])]"
+```

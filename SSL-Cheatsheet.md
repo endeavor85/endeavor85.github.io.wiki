@@ -36,10 +36,12 @@ The download will contain three files:
 1. Select any of the target load balancers from the list and open its 'Listeners' tab.
 1. On the HTTPS entry in the SSL Certificate column, choose 'Select' (or 'Change' if there is an existing certificate).
 1. Select "Upload a new SSL Certificate" and complete the form as follows:
-    * Certificate Name: `ALIAS-[CA][DATE]` (how the certificate will appear in EC2 dropdown menus)
-    * Private Key: (copy text from `ALIAS.keypair.pem`)
-    * Public Key Certificate: (copy text from `#########.crt`)
-    * Certificate Chain: (copy text from `gd_bundle-g2-g1.crt`)
+   * Certificate Name: `ALIAS-[CA][DATE]` (how the certificate will appear in EC2 dropdown menus)
+   * Private Key: (copy text from `ALIAS.keypair.pem`)
+   * Public Key Certificate: (copy text from `#########.crt`)
+     * for Namecheap EssentialSSL Wildcard certificate - use `STAR_ALIAS.com.crt`
+   * Certificate Chain: (copy text from `gd_bundle-g2-g1.crt`)
+     * for Namecheap EssentialSSL Wildcard certificate - concatenate crts in this order: `COMODORSADomainValidationSecureServerCA.crt`, `COMODORSAAddTrustCA.crt`, `AddTrustExternalCARoot.crt`
 1. Repeat for additional load balancers where appropriate.
 
 ##### Securing Subdomains

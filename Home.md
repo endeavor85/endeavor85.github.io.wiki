@@ -20,6 +20,7 @@
 
 ### AWS
 * [[AWS CloudFormation]]
+* [[Use IAM Roles with localhost]]
 
 ### Web
 * [[HTTP Cache Control]]

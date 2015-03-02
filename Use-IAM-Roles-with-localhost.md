@@ -39,7 +39,7 @@
 
 Now the IAM user will be able to assume the IAM role and its permissions.  This is done by requesting temporary AWS credentials and using them to access AWS services.  The temporary credentials have the same permissions as the IAM role.
 
-Here is an example Java program that uses IAM user credentials (with no permissions) to assume the IAM role.  It uses the temporary credentials to read the contents of a file in an S3 bucket.
+Here is an example Java program that uses IAM user credentials (with no permissions) to assume the IAM role.  It uses the temporary credentials to read the contents of a file in an S3 bucket.  The IAM role in the example has a single policy which gives read access to the S3 bucket (the policy definition appears after the code).
 
 ```java
 import java.io.BufferedReader;
@@ -90,5 +90,22 @@ public class STSAssumeRoleTest
 			System.out.println(line);
 		is.close();
 	}
+}
+```
+Policy Definition (S3 read-only)
+```json
+{
+  "Statement": [
+    {
+      "Sid": "",
+      "Action": [
+        "s3:GetObject"
+      ],
+      "Effect": "Allow",
+      "Resource": [
+        "arn:aws:s3:::BUCKET_NAME/*"
+      ]
+    }
+  ]
 }
 ```

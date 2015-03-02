@@ -70,10 +70,18 @@ public class STSAssumeRoleTest
 		// assign a dummy session name
 		String roleSessionName = "dev-session-" + System.currentTimeMillis();
 
-		STSAssumeRoleSessionCredentialsProvider sessionCredsProvider = new STSAssumeRoleSessionCredentialsProvider(new BasicAWSCredentials(accessKey, secretKey), roleARN, roleSessionName);
+		// request temporary credentials for the IAM role
+		STSAssumeRoleSessionCredentialsProvider sessionCredsProvider
+			= new STSAssumeRoleSessionCredentialsProvider(
+				new BasicAWSCredentials(accessKey, secretKey),
+				roleARN,
+				roleSessionName
+			);
 
+		// connect to S3 with the temporary credentials
 		AmazonS3Client s3client = new AmazonS3Client(sessionCredsProvider.getCredentials());
 
+		// read the S3 object and print its contents
 		S3Object s3obj = s3client.getObject(bucket, key);
 		S3ObjectInputStream is = s3obj.getObjectContent();
 		BufferedReader in = new BufferedReader(new InputStreamReader(is));

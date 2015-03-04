@@ -27,3 +27,6 @@
 
 ### Frontend
 * [[Node, Grunt, Bower]]
+
+### Maven
+* [[Maven Deploy Artifacts to S3 Bucket]]

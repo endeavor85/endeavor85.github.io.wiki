@@ -2,4 +2,4 @@
 1. `altair-config`
 1. `altair-parent`
 1. `aquila-altair` (skip tests)
-1. <target project>
+1. &lt;target project&gt;

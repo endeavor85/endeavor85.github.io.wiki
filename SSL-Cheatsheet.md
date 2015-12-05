@@ -32,7 +32,7 @@ The download will contain three files:
 * `gdig2.crt`
 
 ##### Upload SSL Certificate to AWS for use by EC2 Load Balancers
-1. In the AWS Console, navigate to EC2 -> Network & Security -> Load Balancers.
+1. In the AWS Console, navigate to EC2 -> Load Balancing -> Load Balancers.
 1. Select any of the target load balancers from the list and open its 'Listeners' tab.
 1. On the HTTPS entry in the SSL Certificate column, choose 'Select' (or 'Change' if there is an existing certificate).
 1. Select "Upload a new SSL Certificate" and complete the form as follows:

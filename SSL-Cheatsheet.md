@@ -39,10 +39,10 @@ The download will contain three files:
    * Certificate Name: `ALIAS-[CA][DATE]` (how the certificate will appear in EC2 dropdown menus)
    * Private Key: (copy text from `ALIAS.keypair.pem`)
    * Public Key Certificate: (copy text from `#########.crt`)
-     * for Namecheap EssentialSSL Wildcard certificate - use `STAR_ALIAS.crt`
+     * for Namecheap EssentialSSL Wildcard certificate - use `_ALIAS.crt`
    * Certificate Chain:
      * for **GoDaddy** - copy text from `gd_bundle-g2-g1.crt`
-     * for **Namecheap** EssentialSSL Wildcard certificate - concatenate crts in this order: `COMODORSADomainValidationSecureServerCA.crt`, `COMODORSAAddTrustCA.crt`, `AddTrustExternalCARoot.crt`
+     * for **Namecheap** EssentialSSL Wildcard certificate - copy text from `_ALIAS.ca-bundle`
 1. Repeat for additional load balancers where appropriate.
 
 ##### Securing Subdomains

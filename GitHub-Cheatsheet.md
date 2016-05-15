@@ -30,14 +30,14 @@ Host github-user1
     HostName github.com
     PreferredAuthentications publickey
     User git
-    IdentityFile /c/Users/steel/.ssh/user1_github_rsa
+    IdentityFile /c/Users/.../.ssh/user1_github_rsa
 
 # GitHub user2
 Host github-user2
     HostName github.com
     PreferredAuthentications publickey
     User git
-    IdentityFile /c/Users/steel/.ssh/user2_github_rsa
+    IdentityFile /c/Users/.../.ssh/user2_github_rsa
 ```
 
 Now, to clone a repository with `user1`

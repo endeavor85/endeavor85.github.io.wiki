@@ -43,11 +43,11 @@ Host github-user2
 Now, to clone a repository with `user1`
 
 ```sh
-git clone git@github-user1:the/repo.git
+git clone github-user1:the/repo.git
 ```
 
 And with `user2`
 
 ```sh
-git clone git@github-user2:the/repo.git
+git clone github-user2:the/repo.git
 ```

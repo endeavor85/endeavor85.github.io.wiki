@@ -10,10 +10,9 @@ In the instructions below, substitute the domain name for ALIAS (e.g., ALIAS=myd
 
 ##### Generate public and private RSA key pair and Certificate Signing Request (CSR) (produces ALIAS.keypair.pem and ALIAS.csr.pem):
 ```
-openssl req -new -newkey rsa:2048 -nodes -out ALIAS.csr.pem -keyout ALIAS.keypair.pem
+openssl req -newkey rsa:2048 -nodes -out ALIAS.csr.pem -keyout ALIAS.keypair.pem \
+    -subj "/CN=*.domain.com/OU=Department Name/O=Company Name/L=CITY/ST=STATE/C=US"
 ```
-> When prompted, enter the details similar to below (and leave challenge passcode blank):
-  `CN=ALIAS, OU=Web Service, O="Aquila Technical Systems, LLC.", L=Manor, ST=Texas, C=US`
 
 > (don't use a passphrase for the private key - can't upload to amazon that way)
 

@@ -11,9 +11,6 @@
 * [[AWS CLI Cheatsheet]]
 * [[DNS Cheatsheet]]
 
-### Certification Notes
-* [[Security+]]
-
 ### Eclipse
 * [Java Code Format](https://gist.github.com/endeavor85/3b97a310cc5e697b21c4)
 

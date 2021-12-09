@@ -28,10 +28,10 @@
 - [AWS SageMaker Studio Lab](https://aws.amazon.com/blogs/aws/now-in-preview-amazon-sagemaker-studio-lab-a-free-service-to-learn-and-experiment-with-ml/)
 - [TensorFlow](https://www.tensorflow.org/tutorials)
 
-## Languages
+### Languages
 - [Rust](https://exercism.org/tracks/rust/)
 
-## Quantum Computing
+### Quantum Computing
 - [Quantum Computing for the Very Curious](https://quantum.country/qcvc)
 
 ### Blockchain, Bitcoin

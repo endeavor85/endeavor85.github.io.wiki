@@ -16,6 +16,8 @@ Login via `ssh` with user `pi`, password `raspberry`
 ssh pi@RASPI_IP
 ```
 
+## Initial Setup
+
 (You can run `raspi-config` here if you want)
 
 (Change default password)
@@ -25,6 +27,8 @@ Bring packages up to date
 ```sh
 sudo apt update && sudo apt upgrade -y && sudo reboot
 ```
+
+## Installing Docker
 
 Install docker from official hosted docker script
 
@@ -56,6 +60,8 @@ Check that docker installed successfully
 ```sh
 docker version
 ```
+
+## Installing `docker-compose`
 
 Install `docker-compose` as a docker image (hosted by linuxserver).
 

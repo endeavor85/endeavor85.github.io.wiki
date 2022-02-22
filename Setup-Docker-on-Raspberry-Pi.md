@@ -59,21 +59,31 @@ docker version
 
 Install `docker-compose` as a docker image (hosted by linuxserver).
 
-# download docker-compose script
+Download `docker-compose` install script
+
 ```sh
-
 sudo curl -L --fail https://raw.githubusercontent.com/linuxserver/docker-docker-compose/master/run.sh -o /usr/local/bin/docker-compose
+```
 
-# make docker-compose executable
+Make `docker-compose` executable
+
+```sh
 sudo chmod +x /usr/local/bin/docker-compose
+```
 
-# launch Docker daemon at startup
+Set Docker daemon to run at startup
+
+```sh
 sudo loginctl enable-linger $USER
+```
 
+Reboot the Raspberry Pi
+
+```sh
 sudo reboot
 ```
 
-Verify `docker-compose` setup
+Once rebooted, verify `docker-compose` setup
 
 ```sh
 docker-compose version

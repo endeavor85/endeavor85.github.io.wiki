@@ -57,10 +57,11 @@ Check that docker installed successfully
 docker version
 ```
 
-Install `docker-compose` as docker image (hosted by linuxserver)
+Install `docker-compose` as a docker image (hosted by linuxserver).
 
-```sh
 # download docker-compose script
+```sh
+
 sudo curl -L --fail https://raw.githubusercontent.com/linuxserver/docker-docker-compose/master/run.sh -o /usr/local/bin/docker-compose
 
 # make docker-compose executable

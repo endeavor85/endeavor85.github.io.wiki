@@ -24,7 +24,7 @@
 - [Hubris - Embedded OS in Rust](https://github.com/oxidecomputer/hubris)
 - [Using Rust for Embedded](https://opensource.com/article/21/10/rust-embedded-development)
 
-## Raspberry Pi
+### Raspberry Pi
 - [Setup Docker on Raspberry Pi](https://github.com/endeavor85/endeavor85.github.io/wiki/Setup-Docker-on-Raspberry-Pi)
 
 ### Machine Learning

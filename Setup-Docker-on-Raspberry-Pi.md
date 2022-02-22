@@ -42,7 +42,7 @@ dockerd-rootless-setuptool.sh install
 Append the following to `~/.bashrc`
 
 ```
-export DOCKER_HOST=unix:///run/user/1000/docker.sock
+echo -e "export DOCKER_HOST=unix:///run/user/1000/docker.sock\n" >> ~/.bashrc
 ```
 
 Source  `~/.bashrc` to set `DOCKER_HOST`

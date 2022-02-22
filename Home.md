@@ -25,7 +25,7 @@
 - [Using Rust for Embedded](https://opensource.com/article/21/10/rust-embedded-development)
 
 ### Raspberry Pi
-- [Setup Docker on Raspberry Pi](https://github.com/endeavor85/endeavor85.github.io/wiki/Setup-Docker-on-Raspberry-Pi)
+- [[Setup Docker on Raspberry Pi]]
 
 ### Machine Learning
 - [AWS SageMaker Studio Lab](https://aws.amazon.com/blogs/aws/now-in-preview-amazon-sagemaker-studio-lab-a-free-service-to-learn-and-experiment-with-ml/)

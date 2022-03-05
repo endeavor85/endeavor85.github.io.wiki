@@ -26,6 +26,7 @@
 
 ### Raspberry Pi
 - [[Setup Docker on Raspberry Pi]]
+- [How to Boot Raspberry Pi 4 / 400 From a USB SSD or Flash Drive](https://www.tomshardware.com/how-to/boot-raspberry-pi-4-usb)
 
 ### Machine Learning
 - [AWS SageMaker Studio Lab](https://aws.amazon.com/blogs/aws/now-in-preview-amazon-sagemaker-studio-lab-a-free-service-to-learn-and-experiment-with-ml/)

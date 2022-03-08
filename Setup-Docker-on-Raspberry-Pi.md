@@ -6,6 +6,8 @@ Copy a fresh **Raspberry Pi OS Lite (64-bit)** image to an [SSD](https://jamesac
 
 Add `ssh` file to the root of the resulting image (when mounted to windows file system)
 
+> NOTE: consider adding the initial setup steps in `firstrun.sh` to the `/boot` directory also, which should be executed at first boot.
+
 Insert the SD card into your Raspberry Pi and power on the Raspberry Pi
 
 Determine the IP address of the raspi (you can use your router to see IPs for connected devices).

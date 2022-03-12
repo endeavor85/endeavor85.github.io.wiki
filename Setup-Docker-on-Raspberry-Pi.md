@@ -91,7 +91,7 @@ Reboot the Raspberry Pi
 sudo reboot
 ```
 
-Once rebooted, verify `docker-compose` setup
+Once rebooted, verify `docker-compose` setup (this will also download and install the `docker-compose` image)
 
 ```sh
 docker-compose version

@@ -26,6 +26,7 @@
 
 ### Raspberry Pi
 - [[Setup Docker on Raspberry Pi]]
+- [[Raspberry Pi 4 USB SSD]]
 - [How to Boot Raspberry Pi 4 / 400 From a USB SSD or Flash Drive](https://www.tomshardware.com/how-to/boot-raspberry-pi-4-usb)
 
 ### Machine Learning

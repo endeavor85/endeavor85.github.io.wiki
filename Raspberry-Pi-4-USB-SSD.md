@@ -43,6 +43,8 @@ p (primary partition)
 
 532480 (use the same starting sector number noted before)
 
+[Enter] (use all remaining space)
+
 n (remove the signature)
 
 p (print the resulting partition table)

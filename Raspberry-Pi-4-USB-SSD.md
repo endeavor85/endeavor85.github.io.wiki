@@ -121,6 +121,10 @@ Device     Boot  Start       End   Sectors   Size Id Type
 Command (m for help): w
 ```
 
+```sh
+sudo resize2fs /dev/sda2
+```
+
 poweroff the pi
 
 remove the SD card

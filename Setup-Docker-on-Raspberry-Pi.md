@@ -63,20 +63,16 @@ Check that docker installed successfully
 docker version
 ```
 
-## Installing `docker-compose`
-
-Install `docker-compose` as a docker image (hosted by linuxserver).
-
-Download `docker-compose` install script
+Install `docker compose` plugin (uses compose v2)
 
 ```sh
-sudo curl -L --fail https://raw.githubusercontent.com/linuxserver/docker-docker-compose/master/run.sh -o /usr/local/bin/docker-compose
+sudo apt-get install docker-compose-plugin
 ```
 
-Make `docker-compose` executable
+Verify `docker compose` plugin
 
 ```sh
-sudo chmod +x /usr/local/bin/docker-compose
+docker compose version
 ```
 
 Set Docker daemon to run at startup

@@ -12,6 +12,7 @@
 - [[AWS CLI Cheatsheet]]
 - [[DNS Cheatsheet]]
 - [[Checksum Cheatsheet]]
+- [Bash Oneliners](https://github.com/onceupon/Bash-Oneliner)
 
 ### Software Engineering
 

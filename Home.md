@@ -13,6 +13,7 @@
 - [[DNS Cheatsheet]]
 - [[Checksum Cheatsheet]]
 - [Bash Oneliners](https://github.com/onceupon/Bash-Oneliner)
+- [[VS Code Cheatsheet]]
 
 ### Software Engineering
 

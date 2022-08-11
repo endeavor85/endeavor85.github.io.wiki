@@ -2,6 +2,8 @@
 
 ## Windows shortcuts to open projects
 
+Ref: [Open a remote folder or workspace](https://code.visualstudio.com/docs/remote/wsl#_open-a-remote-folder-or-workspace)
+
 Shortcuts make it convenient to pick up a project right where you left off.  Here's how to launch VS Code and open projects in various environments.
 
 ### Local (Windows)

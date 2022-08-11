@@ -21,3 +21,10 @@ Use `wsl+<distro_name>`. In PowerShell, run `wsl -l` to list distros.
 Use `ssh-remote+<remote_ip>`.
 
 `code --remote ssh-remote+192.168.10.10 /home/me/git/project`
+
+## Dev Containers
+
+[Dev Container CLI](https://code.visualstudio.com/docs/remote/devcontainer-cli)
+
+- can open devcontainer from command line (or shortcut icon)
+- can automate/run devcontainer tasks from command line

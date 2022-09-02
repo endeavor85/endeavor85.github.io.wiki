@@ -49,6 +49,7 @@
 ### Docker
 - [Docker CLI](https://docs.docker.com/engine/reference/commandline/cli/)
 - [Docker Compose CLI](https://docs.docker.com/compose/reference/)
+- [`hadolint`](https://github.com/hadolint/hadolint) - Dockerfile checker and linter
 
 ### Eclipse
 - [Java Code Format](https://gist.github.com/endeavor85/3b97a310cc5e697b21c4)

@@ -1,5 +1,7 @@
 - [[Gists]]
 - [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge)
+- [Easy Server](https://github.com/evertramos/easy-server) - for kick-starting servers
+- [Base Script](https://github.com/evertramos/basescript) - for kick-starting servers
 
 ### Cheatsheets
 - [ASCII Table](http://www.steelendeavor.com/ascii.html)

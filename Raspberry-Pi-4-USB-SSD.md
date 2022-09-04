@@ -125,6 +125,12 @@ Command (m for help): w
 sudo resize2fs /dev/sda2
 ```
 
+if prompted to run `e2fsck`:
+
+```sh
+sudo e2hsck -f /dev/sda2
+```
+
 poweroff the pi
 
 remove the SD card

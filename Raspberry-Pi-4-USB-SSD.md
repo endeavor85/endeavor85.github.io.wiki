@@ -45,7 +45,7 @@ p (primary partition)
 
 [Enter] (use all remaining space)
 
-n (remove the signature)
+n (don't remove the signature)
 
 p (print the resulting partition table)
 

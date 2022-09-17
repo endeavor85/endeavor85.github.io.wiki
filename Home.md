@@ -13,6 +13,7 @@
 - [[SSL Cheatsheet]]
 - [[AWS CLI Cheatsheet]]
 - [[DNS Cheatsheet]]
+- [[Kubernetes Cheatsheet]]
 - [[Checksum Cheatsheet]]
 - [Bash Oneliners](https://github.com/onceupon/Bash-Oneliner)
 - [[VS Code Cheatsheet]]

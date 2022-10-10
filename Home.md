@@ -18,6 +18,10 @@
 - [Bash Oneliners](https://github.com/onceupon/Bash-Oneliner)
 - [[VS Code Cheatsheet]]
 
+### Tools
+
+- [List of Diagramming Tools](https://github.com/shubhamgrg04/awesome-diagramming)
+
 ### Software Engineering
 
 - [Decision Records](https://martinfowler.com/articles/scaling-architecture-conversationally.html#1.AThinkingAndRecordingToolDecisionRecords)

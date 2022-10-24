@@ -6,6 +6,8 @@ In Windows git shell:
 
 #### Generate ssh keys for both accounts.
 
+https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
+
 > GitHub for Windows will automatically configure the first account for you.  If you aren't using GitHub for Windows you will need to generate the ssh key yourself for both accounts.
 
 ```sh

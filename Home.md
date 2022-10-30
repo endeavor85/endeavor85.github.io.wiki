@@ -44,6 +44,7 @@
 
 ### Languages
 - [Rust](https://exercism.org/tracks/rust/)
+- [Shell Script Best Practices](https://sharats.me/posts/shell-script-best-practices/)
 
 ### Quantum Computing
 - [Quantum Computing for the Very Curious](https://quantum.country/qcvc)

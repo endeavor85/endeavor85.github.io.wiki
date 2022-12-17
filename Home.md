@@ -38,6 +38,9 @@
 - [[Raspberry Pi 4 USB SSD]]
 - [How to Boot Raspberry Pi 4 / 400 From a USB SSD or Flash Drive](https://www.tomshardware.com/how-to/boot-raspberry-pi-4-usb)
 
+### Build tools
+- [CMake Examples](https://github.com/ttroy50/cmake-examples)
+
 ### Machine Learning
 - [AWS SageMaker Studio Lab](https://aws.amazon.com/blogs/aws/now-in-preview-amazon-sagemaker-studio-lab-a-free-service-to-learn-and-experiment-with-ml/)
 - [TensorFlow](https://www.tensorflow.org/tutorials)

@@ -18,6 +18,10 @@
 - [Bash Oneliners](https://github.com/onceupon/Bash-Oneliner)
 - [[VS Code Cheatsheet]]
 
+### Standards
+
+- [Filesystem Hierarchy Standard](https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html)
+
 ### Tools
 
 - [List of Diagramming Tools](https://github.com/shubhamgrg04/awesome-diagramming)

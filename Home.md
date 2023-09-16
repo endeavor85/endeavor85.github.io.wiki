@@ -65,6 +65,9 @@
 - [Docker Compose CLI](https://docs.docker.com/compose/reference/)
 - [`hadolint`](https://github.com/hadolint/hadolint) - Dockerfile checker and linter
 
+### Linux
+- [Linux Kernel Map (interactive)](https://makelinux.github.io/kernel/map/)
+
 ### Eclipse
 - [Java Code Format](https://gist.github.com/endeavor85/3b97a310cc5e697b21c4)
 

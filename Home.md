@@ -31,6 +31,9 @@
 
 - [Decision Records](https://martinfowler.com/articles/scaling-architecture-conversationally.html#1.AThinkingAndRecordingToolDecisionRecords)
 
+### Continuous Integration
+- [Continuous Integration - Martin Fowler](https://martinfowler.com/articles/continuousIntegration.html)
+
 ### Cryptography
 - [Zero Knowledge Proofs](https://blog.goodaudience.com/understanding-zero-knowledge-proofs-through-simple-examples-df673f796d99)
 

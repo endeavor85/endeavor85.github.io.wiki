@@ -48,6 +48,7 @@
 
 ### Networking
 - [IPv6](https://gist.github.com/timothyham/dd003dbad5614b425a8325ec820fd785)
+- [NAT](https://tailscale.com/blog/how-nat-traversal-works)
 
 ### Build tools
 - [CMake Examples](https://github.com/ttroy50/cmake-examples)
